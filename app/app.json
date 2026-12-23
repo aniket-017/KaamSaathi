@@ -1,0 +1,54 @@
+{
+  "expo": {
+    "name": "KaamSaathi",
+    "slug": "kaamsaathi",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "in.kaamsaathi.app",
+      "infoPlist": {
+        "NSCameraUsageDescription": "KaamSaathi uses the camera to take live proof photos of work stages."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#3A2FD9",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "package": "in.kaamsaathi.app",
+      "permissions": [
+        "CAMERA"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "output": "single",
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-font",
+      [
+        "expo-image-picker",
+        {
+          "cameraPermission": "KaamSaathi uses the camera to take live proof photos of work stages."
+        }
+      ]
+    ],
+    "scheme": "kaamsaathi",
+    "splash": {
+      "backgroundColor": "#14112E",
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain"
+    },
+    "experiments": {
+      "typedRoutes": false
+    }
+  }
+}
